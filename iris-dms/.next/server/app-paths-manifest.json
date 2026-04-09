@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/news/page": "app/news/page.js",
+  "/map/page": "app/map/page.js",
+  "/contribute/page": "app/contribute/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/contact/page": "app/contact/page.js"
+}
